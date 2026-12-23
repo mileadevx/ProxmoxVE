@@ -9,7 +9,7 @@ on:
 jobs:
   archive-changelog:
     if: github.repository == 'community-scripts/ProxmoxVE'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     env:
       BRANCH_NAME: github-action-archive-changelog
       AUTOMATED_PR_LABEL: "automated pr"
