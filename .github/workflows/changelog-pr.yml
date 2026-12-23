@@ -8,7 +8,7 @@ on:
 jobs:
   update-changelog-pull-request:
     if: github.repository == 'community-scripts/ProxmoxVE'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     env:
       CONFIG_PATH: .github/changelog-pr-config.json
       BRANCH_NAME: github-action-update-changelog

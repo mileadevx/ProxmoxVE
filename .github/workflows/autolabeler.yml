@@ -9,7 +9,7 @@ on:
 jobs:
   autolabeler:
     if: github.repository == 'community-scripts/ProxmoxVE'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       pull-requests: write
     env:
